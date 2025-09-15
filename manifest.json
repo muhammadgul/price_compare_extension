@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Alibaba–Amazon Price Compare",
+  "version": "1.0",
+  "description": "Compare Alibaba product prices with Amazon automatically.",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.alibaba.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
+
